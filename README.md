@@ -35,7 +35,7 @@ git clone https://github.com/mrconcol/claude-mcp-code-mode ~/.claude/skills/mcp-
 Приватные поля: email, телефон, имя.
 ```
 
-Нет скиллов или работаешь не в Claude Code? Возьми готовый промпт из [PROMPT.md](PROMPT.md).
+Работаешь в ChatGPT, Cursor, Antigravity, Kimi Code или другом агенте? Возьми готовый промпт из [PROMPT.md](PROMPT.md).
 
 ## Важно
 
